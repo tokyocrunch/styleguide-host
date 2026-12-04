@@ -1,6 +1,8 @@
 # Play Laboratory — design notes
 
-Status: milestone 1 in progress. One experiment built (Tether), three proposed.
+> **Superseded (Dec 2026).** Direction changed from mechanical toys to small complete combat loops. Current prototype: `killing-floor/` (see its NOTES.md). Tether is archived in `archive/tether/`. Siphon, Glyph and Rewind below are **not** being pursued as written.
+
+Status (historical): one experiment built (Tether), three proposed.
 Everything here is **hypothesis** until it has playtest observations behind it (see `PLAYTEST.md`).
 
 ---
